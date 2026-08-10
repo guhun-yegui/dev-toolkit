@@ -1,0 +1,9 @@
+{
+  "name": "dev-toolkit-backend",
+  "version": "0.0.0",
+  "private": true,
+  "description": "预留后端目录，后续扩展 API 服务",
+  "scripts": {
+    "dev": "echo \"Backend not implemented yet\" && exit 0"
+  }
+}
